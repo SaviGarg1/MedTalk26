@@ -1,0 +1,169 @@
+/* TOP NAVIGATION MENU */
+.top-menu {
+  background-color: #582630; /* blue placeholder */
+  display: flex;
+  justify-content: space-between; /* left links + right title */
+  align-items: center;
+
+  padding: 12px 20px;
+  box-sizing: border-box;
+}
+
+/* LEFT SIDE LINKS */
+.menu-left {
+  display: flex;
+  align-items: center;
+}
+
+/* LINKS */
+.menu-left a {
+  color: white;
+  text-decoration: none;
+  font-family: sans-serif;
+  font-size: 1.1em;
+  font-weight: bold;
+
+  padding: 0 15px;
+}
+
+/* VERTICAL SEPARATORS */
+.menu-left a:not(:last-child) {
+  border-right: 2px solid white;
+}
+
+/* HOVER EFFECT */
+.menu-left a:hover {
+  text-decoration: underline;
+}
+
+/* RIGHT SIDE TITLE */
+.menu-right {
+  color: white;
+  font-family: sans-serif;
+  font-size: 1em;
+  font-weight: bold;
+}
+
+
+/* GRID LAYOUT */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* exactly 2 columns */
+  gap: 10px;
+
+  padding: 50px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* CARD CONTAINER */
+.card {
+  perspective: 550px;
+  width: 540px;
+  height: 180px; /* FIXED height prevents overlap */
+  color: black;
+}
+
+/* CARD INNER (FLIPPING PART) */
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  color: black;
+  transform-style: preserve-3d;
+  transition: transform 0.6s;
+}
+
+/* FLIP ON HOVER */
+.card:hover .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-back {
+  position: absolute;
+  inset: 0; /* shorthand for top/left/right/bottom = 0 */
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+
+  border: 2px solid black;
+  backface-visibility: hidden;
+  box-sizing: border-box;
+  background-color: #F3E2E4;
+}
+
+.card-front {
+  position: absolute;
+  inset: 0; /* shorthand for top/left/right/bottom = 0 */
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+  
+  font-family: sans-serif;
+  font-size: 1.5em;
+
+  border: 2px solid black;
+  backface-visibility: hidden;
+  box-sizing: border-box;
+  background-color: #F3E2E4;
+}
+
+/* BACK SIDE */
+.card-back {
+  transform: rotateY(180deg);
+}
+
+
+body {
+    background-color: #a54657;
+}
+
+.H2 {
+    text-align: center;
+    background-color: #fff8f7e8;
+    border: 5px solid #000000;
+    padding: 5px;
+    width: 350px;
+    margin: 0 auto;
+    font-family: "Papyrus", fantasy, sans-serif;
+    font-size: 2em;
+    color: #1b0020;
+}
+
+/* =========================
+   CARD BACK IMAGES
+========================= */
+.card-back img {
+  max-width: 100px;
+  max-height: 200px;
+  object-fit: contain;
+  display: block;
+  margin: 12px auto 0;
+}
+
+.welcomeTag {
+    font-size: 15pt;
+}
+
+.H3 {
+    text-align: center;
+    background-color: #fff4f2bf;
+    border: 5px solid #000000;
+    padding: 5px;
+    width: 200px;
+    margin: 0 auto;
+    font-family: "Brush Script MT", cursive, sans-serif;
+    font-size: 1.5em;
+    color: #1b0020;
+}
+.C1, .C2 {
+    background-color:#ffffffe7;
+    border: 10px solid #000000;
+    padding: 15px;
+    text-align: center;
+    margin: 15px;
+    }

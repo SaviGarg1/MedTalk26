@@ -1,0 +1,150 @@
+/* TOP NAVIGATION MENU */
+.top-menu {
+  background-color: #582630; /* blue placeholder */
+  display: flex;
+  justify-content: space-between; /* left links + right title */
+  align-items: center;
+
+  padding: 12px 20px;
+  box-sizing: border-box;
+}
+
+/* LEFT SIDE LINKS */
+.menu-left {
+  display: flex;
+  align-items: center;
+}
+
+/* LINKS */
+.menu-left a {
+  color: white;
+  text-decoration: none;
+  font-family: sans-serif;
+  font-size: 1.1em;
+  font-weight: bold;
+
+  padding: 0 15px;
+}
+
+/* VERTICAL SEPARATORS */
+.menu-left a:not(:last-child) {
+  border-right: 2px solid white;
+}
+
+/* HOVER EFFECT */
+.menu-left a:hover {
+  text-decoration: underline;
+}
+
+/* RIGHT SIDE TITLE */
+.menu-right {
+  color: white;
+  font-family: sans-serif;
+  font-size: 1em;
+  font-weight: bold;
+}
+
+.C1, .C2 {
+    background-color:#ffffffe7;
+    border: 10px solid #000000;
+    padding: 15px;
+    text-align: center;
+    margin: 15px;
+    }
+
+.H1 {
+    background-color: #fff4f2bf;
+    border: 15px solid #000000;
+    margin: 15px;
+    text-align: center;
+    font-family: "Papyrus", fantasy, sans-serif;
+    font-size: 2em;
+    color: #1b0020;
+}
+
+.Table1 {
+  width: 100%;              /* Makes the table span the container */
+  table-layout: fixed;      /* Forces column widths to be respected */
+  border-collapse: collapse;
+}
+
+.Table1 th,
+.Table1 td {
+  padding: 14px;            /* Adds breathing room */
+  word-wrap: break-word;    /* Prevents overflow */
+  vertical-align: top;
+}
+/* TABLE STYLING FOR RANGE PAGE */
+.Table1 {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px auto;
+  background-color: white;
+}
+
+/* TABLE HEADERS */
+.Table1 th {
+  border: 2px solid black;
+  padding: 12px;
+  background-color: #dbeeff;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* TABLE CELLS */
+.Table1 td {
+  border: 2px solid black;
+  padding: 12px;
+  vertical-align: top;
+}
+
+/* ALTERNATING ROW COLOR */
+.Table1 tr:nth-child(even) {
+  background-color: #f6f9ff;
+}
+
+.H2 {
+    text-align: center;
+    background-color: #fff8f7e8;
+    border: 5px solid #000000;
+    padding: 5px;
+    width: 350px;
+    margin: 0 auto;
+    font-family: "Papyrus", fantasy, sans-serif;
+    font-size: 2em;
+    color: #1b0020;
+}
+
+.H3 {
+    text-align: center;
+    background-color: #fff4f2bf;
+    border: 5px solid #000000;
+    padding: 5px;
+    width: 200px;
+    margin: 0 auto;
+    font-family: "Brush Script MT", cursive, sans-serif;
+    font-size: 1.5em;
+    color: #1b0020;
+}
+.Button1, .Button2, .Button3 {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    margin: 10px;
+    font-family: sans-serif;
+    font-size: 1em;
+    color: black;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    background-color: #a54657;
+}
+
+.welcomeTag {
+    font-size: 15pt;
+}
